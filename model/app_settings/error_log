@@ -1,0 +1,33 @@
+[24-May-2018 06:28:57 Etc/GMT] PHP Parse error:  syntax error, unexpected '}' in /home/itourscloud/public_html/v5/model/app_settings/proforma_invoice_pdf.php on line 235
+[24-May-2018 06:31:31 Etc/GMT] PHP Parse error:  syntax error, unexpected '}' in /home/itourscloud/public_html/v5/model/app_settings/proforma_invoice_pdf.php on line 231
+[24-May-2018 07:16:41 Etc/GMT] PHP Parse error:  syntax error, unexpected ';' in /home/itourscloud/public_html/v5/model/app_settings/proforma_invoice_pdf.php on line 244
+[24-May-2018 07:18:07 Etc/GMT] PHP Parse error:  syntax error, unexpected ';' in /home/itourscloud/public_html/v5/model/app_settings/proforma_invoice_pdf.php on line 244
+[24-May-2018 07:20:07 Etc/GMT] PHP Parse error:  syntax error, unexpected ';' in /home/itourscloud/public_html/v5/model/app_settings/proforma_invoice_pdf.php on line 244
+[22-Dec-2025 18:41:40 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: FPDF error: Can't open image file: https://www.demo1.itoursdemo.co.in/crm/images/Admin-Area-Logo.png in /home/itourjh2/public_html/demo-1/crm/classes/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/classes/fpdf/fpdf.php(1259): FPDF->Error('Can't open imag...')
+#1 /home/itourjh2/public_html/demo-1/crm/classes/fpdf/fpdf.php(885): FPDF->_parsepng('https://www.dem...')
+#2 /home/itourjh2/public_html/demo-1/crm/model/app_settings/generic_refund_voucher_pdf.php(62): FPDF->Image('https://www.dem...', 10, 4, 45, 17)
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/classes/fpdf/fpdf.php on line 271
+[22-Dec-2025 18:56:48 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: FPDF error: Can't open image file: https://www.demo1.itoursdemo.co.in/crm/images/Admin-Area-Logo.png in /home/itourjh2/public_html/demo-1/crm/classes/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/classes/fpdf/fpdf.php(1259): FPDF->Error('Can't open imag...')
+#1 /home/itourjh2/public_html/demo-1/crm/classes/fpdf/fpdf.php(885): FPDF->_parsepng('https://www.dem...')
+#2 /home/itourjh2/public_html/demo-1/crm/model/app_settings/generic_refund_voucher_pdf.php(62): FPDF->Image('https://www.dem...', 10, 4, 45, 17)
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/classes/fpdf/fpdf.php on line 271
+[04-Feb-2026 12:17:49 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: FPDF error: Can't open image file: https://www.demo1.itoursdemo.co.in/crm/images/Admin-Area-Logo.png in /home/itourjh2/public_html/demo-1/crm/classes/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/classes/fpdf/fpdf.php(1259): FPDF->Error('Can't open imag...')
+#1 /home/itourjh2/public_html/demo-1/crm/classes/fpdf/fpdf.php(885): FPDF->_parsepng('https://www.dem...')
+#2 /home/itourjh2/public_html/demo-1/crm/model/app_settings/generic_refund_voucher_pdf.php(62): FPDF->Image('https://www.dem...', 10, 4, 45, 17)
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/classes/fpdf/fpdf.php on line 271
+[04-Feb-2026 12:18:06 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: FPDF error: Can't open image file: https://www.demo1.itoursdemo.co.in/crm/images/Admin-Area-Logo.png in /home/itourjh2/public_html/demo-1/crm/classes/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/classes/fpdf/fpdf.php(1259): FPDF->Error('Can't open imag...')
+#1 /home/itourjh2/public_html/demo-1/crm/classes/fpdf/fpdf.php(885): FPDF->_parsepng('https://www.dem...')
+#2 /home/itourjh2/public_html/demo-1/crm/model/app_settings/generic_refund_voucher_pdf.php(62): FPDF->Image('https://www.dem...', 10, 4, 45, 17)
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/classes/fpdf/fpdf.php on line 271

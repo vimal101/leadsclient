@@ -1,0 +1,2102 @@
+    :root {
+      --purple: hsl(267, 55%, 35%);
+      --purple-light: hsl(267, 45%, 45%);
+      --purple-dark: hsl(267, 60%, 25%);
+      --gold: hsl(45, 80%, 55%);
+      --gold-light: hsl(45, 75%, 70%);
+      --gold-dark: hsl(45, 85%, 45%);
+      --accent: hsl(340, 65%, 50%);
+      --accent-light: hsl(340, 55%, 65%);
+      --cream: hsl(45, 30%, 96%);
+      --cream-dark: hsl(45, 25%, 92%);
+      --text: hsl(240, 10%, 20%);
+      --text-muted: hsl(240, 5%, 55%);
+      --white: hsl(0, 0%, 100%);
+      --success: hsl(145, 60%, 40%);
+      --shadow: 0 20px 60px -15px hsla(267, 55%, 35%, 0.2);
+      --shadow-sm: 0 4px 12px hsla(0, 0%, 0%, 0.08);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+      min-height: 100vh;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    h1, h2, h3, h4, h5 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* ========== HEADER ========== */
+    .header {
+      background: linear-gradient(135deg, var(--purple-dark) 0%, var(--purple) 50%, var(--purple-light) 100%);
+      border-radius: 24px 24px 0 0;
+      padding: 32px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .header-pattern {
+      position: absolute;
+      inset: 0;
+      opacity: 0.06;
+      background-image: 
+        radial-gradient(circle at 20% 80%, var(--white) 1px, transparent 1px),
+        radial-gradient(circle at 80% 20%, var(--white) 1px, transparent 1px),
+        radial-gradient(circle at 40% 40%, var(--white) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    .header-content {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .logo-section {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .logo {
+      width: 70px;
+      height: 70px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px hsla(45, 80%, 55%, 0.3);
+    }
+
+    .logo svg {
+      width: 40px;
+      height: 40px;
+      fill: var(--white);
+    }
+
+    .company-info h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: -0.5px;
+    }
+
+    .company-info p {
+      font-size: 13px;
+      color: var(--gold-light);
+      margin-top: 2px;
+    }
+
+   .contact-info {
+      text-align: right;
+      width: 40%;
+    }
+ 
+    .contact-item {
+      display: flex;
+      align-items: start;
+      justify-content: flex-end;
+      gap: 8px;
+      color: hsla(0, 0%, 100%, 0.85);
+      font-size: 13px;
+      margin-bottom: 6px;
+      word-break: break-all;
+    }
+    .contact-item svg {
+      width: 16px;
+      height: 16px;
+      stroke: var(--gold);
+      fill: none;
+      stroke-width: 2;
+      flex-shrink: 0;
+    }
+
+    /* ========== GREETING ========== */
+    .greeting {
+      background: var(--white);
+      padding: 32px;
+      border-left: 4px solid var(--gold);
+    }
+
+    .greeting h2 {
+      font-size: 22px;
+      color: var(--purple);
+      margin-bottom: 12px;
+    }
+
+    .greeting p {
+      color: var(--text-muted);
+      font-size: 15px;
+      max-width: 600px;
+    }
+
+    /* ========== BOARDING PASS ========== */
+    .boarding-pass {
+      background: var(--white);
+      margin: 0;
+      border: 2px dashed var(--gold-light);
+      border-radius: 0;
+      overflow: hidden;
+    }
+
+    .pass-header {
+      background: linear-gradient(135deg, var(--purple) 0%, var(--purple-light) 50%, var(--accent) 100%);
+      padding: 24px 32px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pass-header-bg {
+      position: absolute;
+      inset: 0;
+      opacity: 0.08;
+    }
+
+    .pass-header-bg svg {
+      position: absolute;
+      stroke: var(--white);
+      fill: none;
+      stroke-width: 1.5;
+    }
+
+    .pass-header-bg .globe { top: 10px; left: 20px; width: 60px; height: 60px; }
+    .pass-header-bg .compass { bottom: 5px; right: 40px; width: 50px; height: 50px; }
+    .pass-header-bg .plane-bg { top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(45deg); width: 80px; height: 80px; }
+
+    .pass-header-content {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .pass-title {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .pass-icon {
+      width: 48px;
+      height: 48px;
+      background: hsla(45, 80%, 55%, 0.2);
+      border: 2px solid hsla(45, 80%, 55%, 0.4);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .pass-icon svg {
+      width: 22px;
+      height: 22px;
+      stroke: var(--gold);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .pass-title-text span {
+      font-size: 10px;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .pass-title-text h3 {
+      font-size: 18px;
+      color: var(--white);
+      font-weight: 700;
+    }
+
+    .stamp {
+      width: 72px;
+      height: 72px;
+      border: 3px dashed hsla(45, 80%, 55%, 0.6);
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transform: rotate(12deg);
+    }
+
+    .stamp svg {
+      width: 20px;
+      height: 20px;
+      stroke: var(--gold);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .stamp span {
+      font-size: 8px;
+      color: var(--gold);
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .perforation {
+      position: relative;
+      height: 1px;
+      background: var(--white);
+    }
+
+    .perf-notch {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 20px;
+      height: 40px;
+      background: var(--cream);
+    }
+
+    .perf-notch.left { left: -10px; border-radius: 0 20px 20px 0; }
+    .perf-notch.right { right: -10px; border-radius: 20px 0 0 20px; }
+
+    .perf-line {
+      margin: 0 28px;
+      border-top: 2px dashed hsla(267, 55%, 35%, 0.15);
+    }
+
+    .pass-content {
+      padding: 28px 32px;
+      background: linear-gradient(180deg, var(--white) 0%, hsla(45, 30%, 96%, 0.4) 100%);
+    }
+
+    .flight-path {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .location {
+      flex: 1;
+      text-align: center;
+    }
+
+    .location-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 6px;
+    }
+
+    .location-icon.from { background: hsla(267, 55%, 35%, 0.1); }
+    .location-icon.to { background: hsla(340, 65%, 50%, 0.1); }
+
+    .location-icon svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .location-icon.from svg { stroke: var(--purple); }
+    .location-icon.to svg { stroke: var(--accent); }
+
+    .location span {
+      font-size: 10px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .location h4 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 2px;
+    }
+
+    .location h4.destination { color: var(--accent); }
+
+    .path-line {
+      flex-shrink: 0;
+      width: 90px;
+      height: 2px;
+      background: linear-gradient(90deg, hsla(267, 55%, 35%, 0.2), var(--gold), hsla(267, 55%, 35%, 0.2));
+      position: relative;
+    }
+
+    .path-plane {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 32px;
+      height: 32px;
+      background: var(--white);
+      border-radius: 50%;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .path-plane svg {
+      width: 18px;
+      height: 18px;
+      stroke: var(--gold);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .path-dot {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+
+    .path-dot.start { left: -4px; background: var(--purple); }
+    .path-dot.end { right: -4px; background: var(--accent); }
+
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .detail-card {
+      padding: 16px;
+      background: var(--white);
+      border-radius: 14px;
+      border: 1px solid hsla(267, 55%, 35%, 0.08);
+      box-shadow: 0 2px 6px hsla(0, 0%, 0%, 0.03);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .detail-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 50px;
+      height: 50px;
+      border-radius: 0 0 0 50px;
+    }
+
+    .detail-card:nth-child(1)::before { background: hsla(267, 55%, 35%, 0.05); }
+    .detail-card:nth-child(2)::before { background: hsla(45, 80%, 55%, 0.08); }
+    .detail-card:nth-child(3)::before { background: hsla(340, 65%, 50%, 0.05); }
+
+    .detail-card svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke-width: 2;
+      margin-bottom: 8px;
+    }
+
+    .detail-card:nth-child(1) svg { stroke: var(--purple); }
+    .detail-card:nth-child(2) svg { stroke: var(--gold-dark); }
+    .detail-card:nth-child(3) svg { stroke: var(--accent); }
+
+    .detail-card span {
+      display: block;
+      font-size: 9px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 2px;
+    }
+
+    .detail-card h5 {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .barcode-footer {
+      padding: 14px 32px;
+      background: hsla(45, 30%, 96%, 0.5);
+      border-top: 1px solid hsla(267, 55%, 35%, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .barcode {
+      display: flex;
+      gap: 2px;
+      align-items: flex-end;
+    }
+
+    .bar {
+      background: hsla(267, 55%, 35%, 0.7);
+    }
+
+    .barcode-footer span {
+      font-family: 'Courier New', monospace;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    /* ========== SECTION STYLES ========== */
+    .section {
+      background: var(--white);
+      padding: 32px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid hsla(267, 55%, 35%, 0.08);
+    }
+
+    .section-icon {
+      width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, var(--purple), var(--purple-light));
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px hsla(267, 55%, 35%, 0.25);
+    }
+
+    .section-icon svg {
+      width: 24px;
+      height: 24px;
+      stroke: var(--white);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .section-title h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--purple);
+    }
+
+    .section-title p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* ========== HOTEL SECTION ========== */
+    .hotel-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .hotel-card {
+      background: linear-gradient(135deg, hsla(45, 30%, 96%, 0.5), var(--white));
+      border: 1px solid hsla(267, 55%, 35%, 0.1);
+      border-radius: 16px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .hotel-image {
+      width: 100px;
+      height: 80px;
+      background: linear-gradient(135deg, var(--purple-light), var(--accent));
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hotel-image svg {
+      width: 36px;
+      height: 36px;
+      stroke: var(--white);
+      fill: none;
+      stroke-width: 1.5;
+    }
+
+    .hotel-details h4 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .hotel-location {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .hotel-location svg {
+      width: 14px;
+      height: 14px;
+      stroke: var(--accent);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .hotel-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .hotel-tag {
+      padding: 4px 10px;
+      background: hsla(267, 55%, 35%, 0.08);
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--purple);
+    }
+
+    .hotel-tag.gold {
+      background: hsla(45, 80%, 55%, 0.15);
+      color: var(--gold-dark);
+    }
+
+    .hotel-price {
+      text-align: right;
+    }
+
+    .hotel-price span {
+      font-size: 11px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+
+    .hotel-price h4 {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--success);
+    }
+
+    .hotel-nights {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* ========== TRANSPORT SECTION ========== */
+    .transport-timeline {
+      position: relative;
+      padding-left: 30px;
+    }
+
+    .transport-timeline::before {
+      content: '';
+      position: absolute;
+      left: 10px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(180deg, var(--purple), var(--gold), var(--accent));
+      border-radius: 2px;
+    }
+
+    .transport-item {
+      position: relative;
+      padding: 16px 20px;
+      background: var(--white);
+      border: 1px solid hsla(267, 55%, 35%, 0.1);
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+
+    .transport-item::before {
+      content: '';
+      position: absolute;
+      left: -24px;
+      top: 24px;
+      width: 12px;
+      height: 12px;
+      background: var(--gold);
+      border: 3px solid var(--white);
+      border-radius: 50%;
+      box-shadow: 0 0 0 3px hsla(45, 80%, 55%, 0.3);
+    }
+
+    .transport-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .transport-day {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .day-badge {
+      padding: 4px 12px;
+      background: linear-gradient(135deg, var(--purple), var(--purple-light));
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .transport-date {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .transport-vehicle {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      background: hsla(45, 80%, 55%, 0.15);
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gold-dark);
+    }
+
+    .transport-vehicle svg {
+      width: 16px;
+      height: 16px;
+      stroke: var(--gold-dark);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .transport-route {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .route-point {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .route-point svg {
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .route-point.pickup svg { stroke: var(--success); }
+    .route-point.drop svg { stroke: var(--accent); }
+
+    .route-point span {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .route-arrow {
+      flex: 1;
+      height: 2px;
+      background: linear-gradient(90deg, var(--success), var(--accent));
+      position: relative;
+    }
+
+    .route-arrow::after {
+      content: '→';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: var(--white);
+      padding: 0 8px;
+      color: var(--text-muted);
+      font-size: 16px;
+    }
+
+    /* ========== INCLUSIONS/EXCLUSIONS ========== */
+    .inc-exc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .inc-exc-box {
+      padding: 20px;
+      border-radius: 16px;
+    }
+
+    .inc-exc-box.inclusions {
+      background: hsla(145, 60%, 40%, 0.08);
+      border: 1px solid hsla(145, 60%, 40%, 0.2);
+    }
+
+    .inc-exc-box.exclusions {
+      background: hsla(0, 60%, 50%, 0.06);
+      border: 1px solid hsla(0, 60%, 50%, 0.15);
+    }
+
+    .inc-exc-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .inc-exc-header svg {
+      width: 22px;
+      height: 22px;
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .inclusions .inc-exc-header svg { stroke: var(--success); }
+    .exclusions .inc-exc-header svg { stroke: hsl(0, 60%, 50%); }
+
+    .inc-exc-header h4 {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .inclusions .inc-exc-header h4 { color: var(--success); }
+    .exclusions .inc-exc-header h4 { color: hsl(0, 60%, 50%); }
+
+    .inc-exc-list {
+      list-style: none;
+    }
+
+    .inc-exc-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 8px 0;
+      font-size: 14px;
+      color: var(--text);
+      border-bottom: 1px solid hsla(0, 0%, 0%, 0.05);
+    }
+
+    .inc-exc-list li:last-child { border-bottom: none; }
+
+    .inc-exc-list li svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      margin-top: 2px;
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .inclusions .inc-exc-list li svg { stroke: var(--success); }
+    .exclusions .inc-exc-list li svg { stroke: hsl(0, 60%, 50%); }
+
+    /* ========== ITINERARY - PASSPORT STAMP STYLE ========== */
+    .itinerary-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .passport-book {
+      width: 56px;
+      height: 70px;
+      background: linear-gradient(135deg, var(--purple), var(--purple-dark));
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .passport-book::before {
+      content: '';
+      position: absolute;
+      inset: 4px;
+      border: 1px solid var(--gold-light);
+      border-radius: 4px;
+      opacity: 0.4;
+    }
+
+    .passport-book svg {
+      width: 28px;
+      height: 28px;
+      stroke: var(--gold);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .itinerary-header-text h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .itinerary-header-text p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .itinerary-days {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .itinerary-day {
+      background: var(--white);
+      border: 1px solid hsla(267, 55%, 35%, 0.12);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .itinerary-day-header {
+      background: linear-gradient(135deg, hsla(45, 30%, 96%, 0.8), var(--white));
+      padding: 20px 24px;
+      border-bottom: 2px dashed hsla(267, 55%, 35%, 0.1);
+      position: relative;
+    }
+
+    /* Passport Stamp */
+    .day-stamp {
+      position: absolute;
+      top: 12px;
+      right: 16px;
+      width: 72px;
+      height: 72px;
+      border: 3px dashed hsla(340, 65%, 50%, 0.5);
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transform: rotate(12deg);
+      opacity: 0.85;
+    }
+
+    .day-stamp span {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--accent);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .day-stamp small {
+      font-size: 7px;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .day-header-content {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding-right: 80px;
+    }
+
+    .day-badge {
+      width: 50px;
+      height: 50px;
+      background: linear-gradient(135deg, var(--purple), var(--accent));
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 10px hsla(267, 55%, 35%, 0.3);
+    }
+
+    .day-badge span {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--white);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .day-info-text {
+      flex: 1;
+    }
+
+    .day-info-text small {
+      font-size: 11px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .day-highlight {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .day-highlight svg {
+      width: 16px;
+      height: 16px;
+      fill: var(--gold);
+      stroke: none;
+    }
+
+    .day-highlight h4 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--purple);
+    }
+
+    .itinerary-day-content {
+      padding: 20px 24px;
+    }
+
+    .day-description {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .day-description svg {
+      width: 20px;
+      height: 20px;
+      stroke: var(--purple);
+      fill: none;
+      stroke-width: 2;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .day-description p {
+      font-size: 14px;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .day-footer-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid hsla(267, 55%, 35%, 0.08);
+    }
+
+    .info-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 24px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .info-pill.overnight {
+      background: hsla(267, 55%, 35%, 0.08);
+      border: 1px solid hsla(267, 55%, 35%, 0.15);
+      color: var(--purple);
+    }
+
+    .info-pill.meals {
+      background: hsla(45, 80%, 55%, 0.12);
+      border: 1px solid hsla(45, 80%, 55%, 0.3);
+      color: var(--gold-dark);
+    }
+
+    .info-pill svg {
+      width: 16px;
+      height: 16px;
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .info-pill.overnight svg { stroke: var(--purple); }
+    .info-pill.meals svg { stroke: var(--gold-dark); }
+
+    /* ========== PRICING - PRICE TAG STYLE ========== */
+    .pricing-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .pricing-icon-wrap {
+      position: relative;
+    }
+
+    .pricing-icon {
+      width: 52px;
+      height: 52px;
+      background: linear-gradient(135deg, var(--gold), hsl(35, 85%, 50%));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px hsla(45, 80%, 55%, 0.35);
+    }
+
+    .pricing-icon svg {
+      width: 26px;
+      height: 26px;
+      stroke: var(--white);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .pricing-badge {
+      position: absolute;
+      bottom: -4px;
+      right: -4px;
+      width: 22px;
+      height: 22px;
+      background: var(--purple);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .pricing-badge svg {
+      width: 12px;
+      height: 12px;
+      stroke: var(--white);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .pricing-header-text h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .pricing-header-text p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Package Badge */
+    .package-badge-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+
+    .package-badge {
+      position: relative;
+      padding: 14px 32px;
+      background: linear-gradient(135deg, var(--purple), var(--accent), var(--purple));
+      border-radius: 30px;
+      box-shadow: 0 8px 24px hsla(267, 55%, 35%, 0.3);
+    }
+
+    .package-badge-content {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .package-badge svg {
+      width: 20px;
+      height: 20px;
+      stroke: var(--gold);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .package-badge span {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .package-badge-dot {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      background: var(--cream);
+      border-radius: 50%;
+      border: 2px solid var(--purple);
+    }
+
+    .package-badge-dot.left { left: -8px; }
+    .package-badge-dot.right { right: -8px; }
+
+    /* Price Cards Grid */
+    .pricing-cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .price-card {
+      position: relative;
+      background: var(--white);
+      border: 2px solid hsla(267, 55%, 35%, 0.1);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: all 0.25s ease;
+    }
+
+    .price-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+      border-color: hsla(45, 80%, 55%, 0.4);
+    }
+
+    .price-card-top {
+      height: 5px;
+      background: linear-gradient(90deg, var(--purple), var(--gold), var(--accent));
+    }
+
+    .price-card-hole {
+      position: absolute;
+      top: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 14px;
+      height: 14px;
+      background: var(--cream);
+      border-radius: 50%;
+      border: 2px solid hsla(267, 55%, 35%, 0.15);
+    }
+
+    .price-card-content {
+      padding: 28px 16px 20px;
+      text-align: center;
+    }
+
+    .price-card-icon {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 12px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .price-card-icon svg {
+      width: 24px;
+      height: 24px;
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .price-card.adult .price-card-icon { background: hsla(267, 55%, 35%, 0.12); }
+    .price-card.adult .price-card-icon svg { stroke: var(--purple); }
+
+    .price-card.aweb .price-card-icon { background: hsla(340, 65%, 50%, 0.1); }
+    .price-card.aweb .price-card-icon svg { stroke: var(--accent); }
+
+    .price-card.cweb .price-card-icon { background: hsla(45, 80%, 55%, 0.15); }
+    .price-card.cweb .price-card-icon svg { stroke: var(--gold-dark); }
+
+    .price-card.cwnb .price-card-icon { background: hsla(267, 55%, 35%, 0.1); }
+    .price-card.cwnb .price-card-icon svg { stroke: var(--purple); }
+
+    .price-card-label {
+      font-size: 9px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+
+    .price-card-value {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--purple);
+    }
+
+    /* ========== PAYMENT DETAILS - CREDIT CARD STYLE ========== */
+    .payment-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .payment-icon {
+      width: 52px;
+      height: 52px;
+      background: linear-gradient(135deg, var(--purple), var(--accent));
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px hsla(267, 55%, 35%, 0.3);
+    }
+
+    .payment-icon svg {
+      width: 26px;
+      height: 26px;
+      stroke: var(--white);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .payment-header-text h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .payment-header-text p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .credit-card-wrap {
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    .credit-card {
+      background: linear-gradient(135deg, var(--purple), var(--accent), var(--purple));
+      border-radius: 20px;
+      padding: 28px;
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 50px hsla(267, 55%, 35%, 0.4);
+    }
+
+    .credit-card::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 280px;
+      height: 280px;
+      background: hsla(0, 0%, 100%, 0.06);
+      border-radius: 50%;
+    }
+
+    .credit-card::after {
+      content: '';
+      position: absolute;
+      bottom: -40%;
+      left: -10%;
+      width: 200px;
+      height: 200px;
+      background: hsla(0, 0%, 100%, 0.04);
+      border-radius: 50%;
+    }
+
+    .card-chip-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .card-chip {
+      width: 48px;
+      height: 36px;
+      background: linear-gradient(135deg, var(--gold), hsl(40, 85%, 65%));
+      border-radius: 6px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2px;
+      padding: 6px;
+    }
+
+    .chip-cell {
+      background: hsla(35, 70%, 40%, 0.35);
+      border-radius: 2px;
+    }
+
+    .card-shield svg {
+      width: 32px;
+      height: 32px;
+      stroke: hsla(45, 80%, 55%, 0.5);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .card-details {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .card-detail-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .card-detail-row svg {
+      width: 20px;
+      height: 20px;
+      stroke: var(--gold);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .card-detail-info small {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: hsla(0, 0%, 100%, 0.6);
+    }
+
+    .card-detail-info p {
+      font-size: 16px;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .card-detail-info p.mono {
+      font-family: 'Courier New', monospace;
+      letter-spacing: 2px;
+    }
+
+    .card-footer {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid hsla(0, 0%, 100%, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      z-index: 1;
+    }
+
+    .card-footer small {
+      font-size: 11px;
+      color: hsla(0, 0%, 100%, 0.4);
+    }
+
+    .card-logos {
+      display: flex;
+      gap: 6px;
+    }
+
+    .card-logo {
+      width: 32px;
+      height: 20px;
+      background: hsla(0, 0%, 100%, 0.12);
+      border-radius: 4px;
+    }
+
+    /* ========== TERMS & CONDITIONS ========== */
+    .terms-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .terms-icon {
+      width: 52px;
+      height: 52px;
+      background: linear-gradient(135deg, hsla(267, 55%, 35%, 0.12), hsla(340, 65%, 50%, 0.08));
+      border-radius: 14px;
+      border: 2px solid hsla(267, 55%, 35%, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .terms-icon svg {
+      width: 26px;
+      height: 26px;
+      stroke: var(--purple);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .terms-header-text h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .terms-header-text p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .terms-card {
+      background: var(--white);
+      border: 1px solid hsla(267, 55%, 35%, 0.1);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .terms-list {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .term-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .term-number {
+      width: 28px;
+      height: 28px;
+      background: hsla(267, 55%, 35%, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--purple);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .term-item p {
+      font-size: 14px;
+      color: var(--text);
+      line-height: 1.5;
+      padding-top: 4px;
+    }
+
+    .terms-footer {
+      padding: 16px 24px;
+      background: hsla(45, 30%, 96%, 0.6);
+      border-top: 1px solid hsla(267, 55%, 35%, 0.08);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .terms-footer svg {
+      width: 18px;
+      height: 18px;
+      stroke: var(--accent);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .terms-footer p {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* ========== AUTHORIZED SIGNATURE ========== */
+    .signature-section {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 24px;
+    }
+
+    .signature-card {
+      position: relative;
+      background: var(--white);
+      border: 2px solid hsla(267, 55%, 35%, 0.15);
+      border-radius: 16px;
+      padding: 24px;
+      max-width: 320px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .signature-stamp {
+      position: absolute;
+      top: -12px;
+      right: -12px;
+      width: 60px;
+      height: 60px;
+      border: 3px dashed hsla(45, 80%, 55%, 0.5);
+      border-radius: 50%;
+      background: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transform: rotate(15deg);
+    }
+
+    .signature-stamp svg {
+      width: 24px;
+      height: 24px;
+      stroke: var(--gold);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .signature-content {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding-right: 50px;
+    }
+
+    .signature-pen {
+      width: 40px;
+      height: 40px;
+      background: hsla(267, 55%, 35%, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .signature-pen svg {
+      width: 20px;
+      height: 20px;
+      stroke: var(--purple);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .signature-info small {
+      font-size: 10px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .signature-info h4 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 4px;
+    }
+
+    .signature-info p {
+      font-size: 13px;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .signature-line {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 2px dashed hsla(267, 55%, 35%, 0.2);
+    }
+
+    .signature-line-inner {
+      height: 24px;
+      border-bottom: 1px solid hsla(267, 55%, 35%, 0.25);
+    }
+
+    /* ========== FOOTER ========== */
+    .footer {
+      background: linear-gradient(135deg, var(--purple-dark), var(--purple));
+      border-radius: 0 0 24px 24px;
+      padding: 32px;
+      text-align: center;
+      color: var(--white);
+    }
+
+    .footer-logo {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border-radius: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+
+    .footer-logo svg {
+      width: 32px;
+      height: 32px;
+      fill: var(--white);
+    }
+
+    .footer h4 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .footer p {
+      font-size: 13px;
+      color: hsla(0, 0%, 100%, 0.7);
+      margin-bottom: 20px;
+    }
+
+    .footer-contacts {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer-contact {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: hsla(0, 0%, 100%, 0.85);
+    }
+
+    .footer-contact svg {
+      width: 16px;
+      height: 16px;
+      stroke: var(--gold);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .footer-note {
+      margin-top: 24px;
+      padding: 16px 24px;
+      background: hsla(0, 0%, 100%, 0.1);
+      border-radius: 10px;
+      font-size: 12px;
+      color: var(--gold-light);
+    }
+
+    .copyright {
+      margin-top: 20px;
+      font-size: 12px;
+      color: hsla(0, 0%, 100%, 0.5);
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 768px) {
+      .header-content { flex-direction: column; text-align: center; }
+      .contact-info {
+      text-align: right;
+      width: 40%;
+    }
+ 
+    .contact-item {
+      display: flex;
+      align-items: start;
+      justify-content: flex-end;
+      gap: 8px;
+      color: hsla(0, 0%, 100%, 0.85);
+      font-size: 13px;
+      margin-bottom: 6px;
+      word-break: break-all;
+    }
+    .contact-item svg {
+      width: 16px;
+      height: 16px;
+      stroke: var(--gold);
+      fill: none;
+      stroke-width: 2;
+      flex-shrink: 0;
+    }
+      .flight-path { flex-direction: column; }
+      .path-line { width: 2px; height: 50px; }
+      .path-dot.start { top: -4px; left: 50%; transform: translateX(-50%); }
+      .path-dot.end { bottom: -4px; top: auto; left: 50%; transform: translateX(-50%); }
+      .path-plane { top: 50%; left: 50%; }
+      .details-grid { grid-template-columns: 1fr; }
+      .hotel-card { grid-template-columns: 1fr; text-align: center; }
+      .hotel-price { text-align: center; }
+      .inc-exc-grid { grid-template-columns: 1fr; }
+      .pricing-cards { grid-template-columns: repeat(2, 1fr); }
+      .transport-route { flex-direction: column; gap: 8px; }
+      .route-arrow { width: 100%; height: 2px; }
+      .day-stamp { display: none; }
+      .day-header-content { padding-right: 0; }
+      .signature-section { justify-content: center; }
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 20px 12px; }
+      .section { padding: 20px; }
+      .pricing-cards { grid-template-columns: 1fr; }
+    }
+
+    /* ========== PRINT STYLES ========== */
+    @media print {
+      /* Set page size and margins for desktop-like layout */
+      @page {
+        size: A4;
+        margin: 0.5cm;
+      }
+
+      /* Force browsers to print backgrounds and colors */
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color-adjust: exact !important;
+      }
+
+      body {
+        background: var(--cream) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+
+      .container {
+        max-width: 100% !important;
+        width: 100% !important;
+        padding: 20px !important;
+        margin: 0 !important;
+      }
+
+      /* Override responsive styles - maintain desktop layout */
+      .header-content {
+        flex-direction: row !important;
+        text-align: left !important;
+      }
+
+      .contact-info {
+        text-align: right !important;
+        width: 40% !important;
+      }
+
+     .contact-item {
+      display: flex !important;
+      align-items: start !important;
+      justify-content: flex-end !important;
+      gap: 8px !important;
+      color: hsla(0, 0%, 100%, 0.85) !important;
+      font-size: 13px !important;
+      margin-bottom: 6px !important;
+      word-break: break-all !important;
+    }
+    .contact-item svg {
+      width: 16px !important;
+      height: 16px !important;
+      stroke: var(--gold) !important;
+      fill: none !important;
+      stroke-width: 2 !important;
+      flex-shrink: 0 !important;
+    }
+
+  .contact-item span {
+    grid-column: 2;
+    text-align: right !important;
+    word-break: break-word !important;
+    overflow-wrap: anywhere !important;
+  }
+      .flight-path {
+        flex-direction: row !important;
+      }
+
+      .path-line {
+        width: 90px !important;
+        height: 2px !important;
+      }
+
+      .path-dot.start {
+        top: 50% !important;
+        left: -4px !important;
+        transform: translateY(-50%) !important;
+      }
+
+      .path-dot.end {
+        top: 50% !important;
+        right: -4px !important;
+        transform: translateY(-50%) !important;
+      }
+
+      .path-plane {
+        top: 50% !important;
+        left: 50% !important;
+        transform: translate(-50%, -50%) !important;
+      }
+
+      .details-grid {
+        grid-template-columns: repeat(3, 1fr) !important;
+      }
+
+      .hotel-card {
+        grid-template-columns: auto 1fr auto !important;
+        text-align: left !important;
+      }
+
+      .hotel-price {
+        text-align: right !important;
+      }
+
+      .inc-exc-grid {
+        grid-template-columns: 1fr 1fr !important;
+      }
+
+      .pricing-cards {
+        grid-template-columns: repeat(4, 1fr) !important;
+      }
+
+      .transport-route {
+        flex-direction: row !important;
+        gap: 16px !important;
+      }
+
+      .route-arrow {
+        width: auto !important;
+        flex: 1 !important;
+        height: 2px !important;
+      }
+
+      .day-stamp {
+        display: flex !important;
+      }
+
+      .day-header-content {
+        padding-right: 80px !important;
+      }
+
+      .signature-section {
+        justify-content: flex-end !important;
+      }
+
+      /* Ensure all gradient backgrounds print */
+      .header {
+        background: linear-gradient(135deg, var(--purple-dark) 0%, var(--purple) 50%, var(--purple-light) 100%) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .logo {
+        background: linear-gradient(135deg, var(--gold), var(--gold-dark)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .pass-header {
+        background: linear-gradient(135deg, var(--purple) 0%, var(--purple-light) 50%, var(--accent) 100%) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .pass-content {
+        background: linear-gradient(180deg, var(--white) 0%, hsla(45, 30%, 96%, 0.4) 100%) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .path-line {
+        background: linear-gradient(90deg, hsla(267, 55%, 35%, 0.2), var(--gold), hsla(267, 55%, 35%, 0.2)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .hotel-card {
+        background: linear-gradient(135deg, hsla(45, 30%, 96%, 0.5), var(--white)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .hotel-image {
+        background: linear-gradient(135deg, var(--purple-light), var(--accent)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .transport-timeline::before {
+        background: linear-gradient(180deg, var(--purple), var(--gold), var(--accent)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .itinerary-day-header {
+        background: linear-gradient(135deg, hsla(45, 30%, 96%, 0.8), var(--white)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .day-badge {
+        background: linear-gradient(135deg, var(--purple), var(--accent)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .pricing-icon {
+        background: linear-gradient(135deg, var(--gold), hsl(35, 85%, 50%)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .package-badge {
+        background: linear-gradient(135deg, var(--purple), var(--accent), var(--purple)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .price-card-top {
+        background: linear-gradient(90deg, var(--purple), var(--gold), var(--accent)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .payment-icon {
+        background: linear-gradient(135deg, var(--purple), var(--accent)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .credit-card {
+        background: linear-gradient(135deg, var(--purple), var(--accent), var(--purple)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .card-chip {
+        background: linear-gradient(135deg, var(--gold), hsl(40, 85%, 65%)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .footer {
+        background: linear-gradient(135deg, var(--purple-dark), var(--purple)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .footer-logo {
+        background: linear-gradient(135deg, var(--gold), var(--gold-dark)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .passport-book {
+        background: linear-gradient(135deg, var(--purple), var(--purple-dark)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .section-icon {
+        background: linear-gradient(135deg, var(--purple), var(--purple-light)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .route-arrow {
+        background: linear-gradient(90deg, var(--success), var(--accent)) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      /* Ensure all colored elements print */
+      .bar {
+        background: hsla(267, 55%, 35%, 0.7) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      /* Remove shadows in print for cleaner output */
+      .logo,
+      .section-icon,
+      .pricing-icon,
+      .payment-icon,
+      .price-card,
+      .credit-card {
+        box-shadow: none !important;
+      }
+
+      /* Page break controls */
+      .section {
+        page-break-inside: avoid;
+      }
+
+      .itinerary-day {
+        page-break-inside: avoid;
+      }
+
+      .hotel-card {
+        page-break-inside: avoid;
+      }
+
+      .transport-item {
+        page-break-inside: avoid;
+      }
+
+      /* Maintain desktop font sizes and spacing */
+      .header {
+        padding: 32px !important;
+      }
+
+      .section {
+        padding: 32px !important;
+      }
+
+      .greeting {
+        padding: 32px !important;
+      }
+
+      .pass-content {
+        padding: 28px 32px !important;
+      }
+
+      /* Ensure proper display of all elements */
+      .header-pattern {
+        display: block !important;
+      }
+
+      .pass-header-bg {
+        display: block !important;
+      }
+
+      /* Prevent unwanted page breaks */
+      .boarding-pass {
+        page-break-inside: avoid;
+      }
+
+      .credit-card-wrap {
+        page-break-inside: avoid;
+      }
+
+      /* Maintain desktop widths */
+      .credit-card-wrap {
+        max-width: 480px !important;
+      }
+
+      /* Ensure proper visibility */
+      .barcode {
+        display: flex !important;
+      }
+
+      /* Fix any overflow issues */
+      .container {
+        overflow: visible !important;
+      }
+
+      /* Ensure proper text alignment */
+      .company-info {
+        text-align: left !important;
+      }
+
+      .hotel-details {
+        text-align: left !important;
+      }
+    }
+  

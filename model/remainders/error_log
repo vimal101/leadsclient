@@ -1,0 +1,24 @@
+[01-Jan-2026 11:15:54 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='Active' and where (MONTH(dob), DAY(dob)) = (MONTH(CURDATE()),DAY(CURDATE()))' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'SELECT * from e...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/remainders/baddy_email_employee_cust.php(12): mysqlQuery('SELECT * from e...')
+#2 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[01-Jan-2026 13:13:10 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='Active' and where (MONTH(dob), DAY(dob)) = (MONTH(CURDATE()),DAY(CURDATE()))' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'SELECT * from e...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/remainders/baddy_email_employee_cust.php(12): mysqlQuery('SELECT * from e...')
+#2 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[21-Jan-2026 16:39:25 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='Active' and where (MONTH(dob), DAY(dob)) = (MONTH(CURDATE()),DAY(CURDATE()))' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'SELECT * from e...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/remainders/baddy_email_employee_cust.php(12): mysqlQuery('SELECT * from e...')
+#2 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[21-Jan-2026 16:39:25 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '0' for key 'PRIMARY' in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'INSERT INTO `re...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/remainders/mail_while_tour.php(56): mysqlQuery('INSERT INTO `re...')
+#2 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85

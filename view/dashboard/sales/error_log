@@ -1,0 +1,20 @@
+[27-Dec-2025 19:54:32 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: usort(): Argument #2 ($callback) must be a valid callback, function "dateSort" not found or invalid function name in /home/itourjh2/public_html/demo-1/crm/view/dashboard/sales/incentive_list_reflect.php:144
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/view/dashboard/sales/incentive_list_reflect.php(144): usort(Array, 'dateSort')
+#1 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/view/dashboard/sales/incentive_list_reflect.php on line 144
+[27-Dec-2025 19:55:04 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: usort(): Argument #2 ($callback) must be a valid callback, function "dateSort" not found or invalid function name in /home/itourjh2/public_html/demo-1/crm/view/dashboard/sales/incentive_list_reflect.php:144
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/view/dashboard/sales/incentive_list_reflect.php(144): usort(Array, 'dateSort')
+#1 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/view/dashboard/sales/incentive_list_reflect.php on line 144
+[20-Jan-2026 18:40:09 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: usort(): Argument #2 ($callback) must be a valid callback, function "dateSort" not found or invalid function name in /home/itourjh2/public_html/demo-1/crm/view/dashboard/sales/incentive_list_reflect.php:144
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/view/dashboard/sales/incentive_list_reflect.php(144): usort(Array, 'dateSort')
+#1 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/view/dashboard/sales/incentive_list_reflect.php on line 144
+[03-Feb-2026 12:41:34 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: usort(): Argument #2 ($callback) must be a valid callback, function "dateSort" not found or invalid function name in /home/itourjh2/public_html/demo-1/crm/view/dashboard/sales/incentive_list_reflect.php:144
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/view/dashboard/sales/incentive_list_reflect.php(144): usort(Array, 'dateSort')
+#1 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/view/dashboard/sales/incentive_list_reflect.php on line 144

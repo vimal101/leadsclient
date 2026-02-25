@@ -1,0 +1,7 @@
+[26-Mar-2018 15:58:35 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '$mail_em_' (T_VARIABLE) in /home/itourscloud/public_html/v4/model/attractions_offers_enquiry/enquiry_master.php on line 67
+[26-Mar-2018 16:07:09 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '$mail_em_' (T_VARIABLE) in /home/itourscloud/public_html/v4/model/attractions_offers_enquiry/enquiry_master.php on line 67
+[30-Dec-2025 16:21:57 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home/itourjh2/public_html/demo-1/crm/model/attractions_offers_enquiry/enquiry_master.php:313
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/controller/attractions_offers_enquiry/whatsapp_send.php(6): enquiry_master->whatsapp_send()
+#1 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/attractions_offers_enquiry/enquiry_master.php on line 313

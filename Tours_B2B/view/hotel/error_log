@@ -1,0 +1,4 @@
+[01-Jan-2026 15:23:16 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: sizeof(): Argument #1 ($value) must be of type Countable|array, null given in /home/itourjh2/public_html/demo-1/crm/Tours_B2B/view/hotel/hotel-listing.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/Tours_B2B/view/hotel/hotel-listing.php on line 25

@@ -1,0 +1,147 @@
+[22-Dec-2025 18:34:01 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='2' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[27-Dec-2025 11:15:08 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='4' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[27-Dec-2025 11:21:13 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='1' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[27-Dec-2025 16:49:38 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='5' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[27-Dec-2025 16:59:26 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='1' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[30-Dec-2025 16:26:46 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='7' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[30-Dec-2025 16:41:16 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='8' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[30-Dec-2025 16:52:21 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='10' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[31-Dec-2025 18:39:05 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='17' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[01-Jan-2026 18:23:29 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='18' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[03-Jan-2026 12:42:25 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='19' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[19-Jan-2026 12:56:51 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='20' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[19-Jan-2026 16:11:52 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='21' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[20-Jan-2026 12:30:11 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='23' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[20-Jan-2026 19:25:00 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='24' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[21-Jan-2026 16:41:17 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='26' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[24-Jan-2026 02:54:56 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='27' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[28-Jan-2026 23:40:26 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='28' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[28-Jan-2026 23:50:34 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='29' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[02-Feb-2026 16:04:47 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='30' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85
+[03-Feb-2026 16:28:09 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '='31' and emp_id='1'' at line 1 in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php:85
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php(85): mysqli_query(Object(mysqli), 'select * from b...')
+#1 /home/itourjh2/public_html/demo-1/crm/model/booker_incentive/incentive.php(17): mysqlQuery('select * from b...')
+#2 /home/itourjh2/public_html/demo-1/crm/controller/booker_incentive/incentive_save.php(8): incentive->save()
+#3 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/app_settings/app_generic_functions.php on line 85

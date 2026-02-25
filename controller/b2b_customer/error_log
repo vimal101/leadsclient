@@ -1,0 +1,5 @@
+[29-Jan-2026 19:05:41 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Object of class mysqli_result could not be converted to string in /home/itourjh2/public_html/demo-1/crm/model/b2b_customer/b2b_customer.php:512
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/controller/b2b_customer/b2bcustomer_update.php(6): b2b_customer->b2b_customer_update()
+#1 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/b2b_customer/b2b_customer.php on line 512

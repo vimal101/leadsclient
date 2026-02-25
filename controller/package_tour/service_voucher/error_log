@@ -1,0 +1,10 @@
+[24-Dec-2025 16:30:32 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: sizeof(): Argument #1 ($value) must be of type Countable|array, null given in /home/itourjh2/public_html/demo-1/crm/model/package_tour/service_voucher/transport_service_voucher.php:31
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/controller/package_tour/service_voucher/transport_service_voucher_save.php(6): transport_service_voucher->transport_service_voucher_save()
+#1 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/package_tour/service_voucher/transport_service_voucher.php on line 31
+[24-Dec-2025 18:12:20 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: sizeof(): Argument #1 ($value) must be of type Countable|array, null given in /home/itourjh2/public_html/demo-1/crm/model/package_tour/service_voucher/transport_service_voucher.php:31
+Stack trace:
+#0 /home/itourjh2/public_html/demo-1/crm/controller/package_tour/service_voucher/transport_service_voucher_save.php(6): transport_service_voucher->transport_service_voucher_save()
+#1 {main}
+  thrown in /home/itourjh2/public_html/demo-1/crm/model/package_tour/service_voucher/transport_service_voucher.php on line 31
